@@ -1,62 +1,92 @@
 {
+  "release_version": "v2.0",
   "status": "passed",
-  "checksummed_files": 8,
+  "checksummed_files": 10,
   "datasets": {
     "train_dataset.json": {
       "records": 11325,
       "identifiers": 3775,
+      "unique_source_docs": 1293,
       "observed_difficulty": {
+        "Easy": 3276,
         "Medium": 1719,
-        "Hard": 6330,
-        "Easy": 3276
+        "Hard": 6330
       },
       "recorded_task_categories": {
-        "Reasoning": 3384,
         "Temporal": 5301,
+        "Reasoning": 3384,
         "Factual": 1464,
         "Temporal_Spatial": 699,
         "Spatial": 477
       }
     },
+    "train_docsplit.json": {
+      "split_version": "v2.0_document_disjoint",
+      "records": 9627,
+      "identifiers": 3209,
+      "unique_source_docs": 1099,
+      "observed_difficulty": {
+        "Easy": 2789,
+        "Medium": 1461,
+        "Hard": 5377
+      },
+      "recorded_task_categories": {
+        "Temporal": 4467,
+        "Reasoning": 2886,
+        "Factual": 1278,
+        "Temporal_Spatial": 600,
+        "Spatial": 396
+      }
+    },
+    "eval_docsplit.json": {
+      "split_version": "v2.0_document_disjoint",
+      "records": 1698,
+      "identifiers": 566,
+      "unique_source_docs": 194,
+      "observed_difficulty": {
+        "Easy": 487,
+        "Medium": 258,
+        "Hard": 953
+      },
+      "recorded_task_categories": {
+        "Temporal": 834,
+        "Reasoning": 498,
+        "Factual": 186,
+        "Temporal_Spatial": 99,
+        "Spatial": 81
+      }
+    },
     "train_split.json": {
+      "split_version": "v1.0_legacy_qid",
       "records": 9627,
       "identifiers": 3209,
       "observed_difficulty": {
         "Easy": 2779,
-        "Hard": 5376,
-        "Medium": 1472
-      },
-      "recorded_task_categories": {
-        "Temporal": 4518,
-        "Reasoning": 2868,
-        "Factual": 1236,
-        "Spatial": 402,
-        "Temporal_Spatial": 603
+        "Medium": 1472,
+        "Hard": 5376
       }
     },
     "eval_split.json": {
+      "split_version": "v1.0_legacy_qid",
       "records": 1698,
       "identifiers": 566,
       "observed_difficulty": {
+        "Easy": 497,
         "Medium": 247,
-        "Hard": 954,
-        "Easy": 497
-      },
-      "recorded_task_categories": {
-        "Temporal": 783,
-        "Reasoning": 516,
-        "Factual": 228,
-        "Temporal_Spatial": 96,
-        "Spatial": 75
+        "Hard": 954
       }
     }
   },
-  "train_eval_identifier_overlap": 0,
-  "eval_questions_sharing_a_training_positive": 546,
+  "v2_docsplit_identifier_overlap": 0,
+  "v2_docsplit_source_doc_overlap": 0,
   "target_hits": 8042,
-  "split_reconstruction": "exact record and ordering match",
-  "model_or_api_execution": false,
-  "git_line_ending_preservation": "passed for all 8 checksummed files",
-  "synthetic_and_configuration_tests": "5 tests passed; no model inference",
-  "original_data_and_result_bytes": "8 files identical to supplied materials"
+  "target_hit_rate": 0.7101,
+  "query_aware_audit_n500": {
+    "core_condition_broken_A": 0.618,
+    "reasoning_premise_impaired_B": 0.142,
+    "effective_disruption_AB": 0.76,
+    "partial_subpoint_retention_C": 0.036,
+    "irrelevant_peripheral_edit_D1": 0.038,
+    "semantic_paraphrase_boundary_D2": 0.166
+  }
 }
